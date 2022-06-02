@@ -47,11 +47,12 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 ### Screenshot 1
 ![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Screenshot1.PNG)
 ### Screen Shot 2 
-Entering an invalid distance. 
+Invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
-Entering an invalid choice of distance unit.
+Invalid unit choice.
+![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Screenshot3.PNG)
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
