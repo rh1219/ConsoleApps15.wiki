@@ -46,7 +46,7 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+(https://drive.google.com/file/d/1eMmoJHVvc-BdjllXhCzTv2yBquXTi5p4/view?usp=sharing)
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
