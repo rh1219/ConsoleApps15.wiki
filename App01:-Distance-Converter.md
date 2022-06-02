@@ -49,8 +49,7 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 ### Screen Shot 2 
 Invalid distance. 
 ### Screen Shot 3
-Invalid unit choice.
-![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Screenshot3.PNG)
+![Screenshot 3](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Screenshot3.PNG)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
