@@ -45,7 +45,7 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 
 ## Required Screen Shots
 ### Screenshot 1
-![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Capture.PNG)
+![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Screenshot1.PNG)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
