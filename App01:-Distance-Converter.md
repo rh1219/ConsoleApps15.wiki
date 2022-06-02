@@ -46,7 +46,7 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 ## Required Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
-(https://drive.google.com/file/d/1eMmoJHVvc-BdjllXhCzTv2yBquXTi5p4/view?usp=sharing)
+![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Capture.PNG)
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
