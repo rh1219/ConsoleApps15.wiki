@@ -73,9 +73,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 10 miles | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = one hundred | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 21 | Error Message & repeat |  | |
+| 01 | Invalid distance | miles = 10 miles | Error Message & repeat| Error Message & repeat | |
+| 02 | Invalid distance | miles = one hundred | Error Message & repeat | Error Message & repeat | |
+| 03 | Invalid unit choice | choice = 21 | Error Message & repeat | Error Message & repeat | |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
