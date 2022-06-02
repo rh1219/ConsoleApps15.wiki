@@ -38,7 +38,7 @@ Only one of the the following features is required to achieve an outstanding app
 
 ## UML Design
 ### Activity Diagram
-![Activity Diagram](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Activity Diagram.PNG)
+![Activity Diagram](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Activity%20Diagram.PNG)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
