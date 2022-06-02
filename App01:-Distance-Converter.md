@@ -44,8 +44,7 @@ https://drive.google.com/file/d/1BCfwEs_SWmB86zChTaKCko60yyMf9nYR/view?usp=shari
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
-### Screen Shot 1 
-One Sample Conversion with valid data
+### Screen Shot 1
 ![Screenshot 1](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/Capture.PNG)
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
