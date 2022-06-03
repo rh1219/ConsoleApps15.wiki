@@ -56,13 +56,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 ![Console Screenshot](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMIScreenshot.PNG)   
-
-### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
     
 ### BMI Chart Used
 
