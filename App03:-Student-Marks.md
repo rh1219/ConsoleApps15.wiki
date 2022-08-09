@@ -46,8 +46,6 @@ Output Grade Profile
 Quit Application
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot5.PNG)
 
-![App03](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03%20Marks.png)
-
 ### Results of Unit Testing
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
