@@ -34,16 +34,16 @@ The first version of this application will allow a tutor to enter a single mark 
 Input Marks
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot1.PNG)
 
-Output Marks
+### Output Marks
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot2.PNG)
 
-Output Stats
+### Output Stats
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot3.PNG)
 
-Output Grade Profile
+### Output Grade Profile
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot4.PNG)
 
-Quit Application
+### Quit Application
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot5.PNG)
 
 ### Results of Unit Testing
