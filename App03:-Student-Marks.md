@@ -31,7 +31,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-Input Marks
+### Input Marks
 ![](https://github.com/rh1219/ConsoleApps15/blob/master/ConsoleAppProject/App03/images/screenshot1.PNG)
 
 ### Output Marks
