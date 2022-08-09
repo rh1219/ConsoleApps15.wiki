@@ -1,4 +1,6 @@
-Welcome to the ConsoleApps15 wiki!
+# Student Name: Rahaat Hussain
+## Student ID: 22045458
+## Course: BSc Computing
 
 I've always been fascinated by various types of technology. This inspired me to study Computer Science in secondary school, and I liked learning about it  so I continued to study it in college and now university. I am particularly interested in of cyber security and web development.
 
